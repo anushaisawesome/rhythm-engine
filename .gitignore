@@ -1,0 +1,12 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+env/
+__pycache__/
+
+# audio + stems
+*.wav
+*.mp3
+
+# Demucs output
+separated/
+
+.DS_Store
